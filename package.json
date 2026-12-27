@@ -1,0 +1,23 @@
+{
+  "name": "mochi-pop-dy-card",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "糯米团子消消乐 · 抖音兴趣卡双层交互小游戏（卡面轻试玩 + 落地页完整闯关）",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

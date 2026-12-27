@@ -1,0 +1,25 @@
+{
+  "AppID": "tta790d12d39d8e9eb01",
+  "CardAppID": "tt879af12719d2c9e322",
+  "PlanName": "糯米团子消消乐 - 治愈甜品消除互动计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7723660790721104680_ext/imagex-q75/c33562c78712.png",
+  "BgMusicUrl": "https://p9-dy.byteimg.com/obj/592c0008939ecf3a46bc",
+  "Button": "进入闯关",
+  "RecommendReasonPrefix": "捏爆软糯",
+  "RecommendReasonSuffix": "团子消消乐",
+  "PrimaryColor": "#683143",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://www.iesdouyin.com/share/microapp/?token=Q0E5N0JFQkE2RDFGNzZqdm5mbWIy&share_channel=copy"
+    }
+  ],
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  }
+}

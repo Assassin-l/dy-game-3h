@@ -1,0 +1,71 @@
+@font-face {
+  font-family: 'MochiCandy';
+  src: url('https://lf-aihub.douyinvod.com/obj/developer/card_7723660790721104680_ext/634659e44fae.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MochiRound';
+  src: url('https://lf-aihub.douyinvod.com/obj/developer/card_7723660790721104680_ext/9923bb44c2bd.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+page {
+  height: 100%;
+}
+
+page,
+view,
+text,
+button,
+image {
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 16px !important;
+  --text-primary: #422532;
+  --text-secondary: #74495b;
+  --text-tertiary: #9a6e80;
+  --text-quaternary: #b993a3;
+  --text-disabled: #c7aab6;
+  --text-inverse: #ffffff;
+  --line-primary: #ff7ea8;
+  --line-default: #ffd3e2;
+  --line-subtle: #f7e3ea;
+  --bg-primary: #ffe6ef;
+  --bg-default: #fff3ee;
+  --bg-subtle: #fff8fa;
+  --item-bg: #fff6f8;
+  --item-border: #ffe0ea;
+  --item-text: #422532;
+  --item-selected-bg: #ffe4ee;
+  --item-selected-border: #ff6e9e;
+  --item-selected-text: #d83470;
+  --result-bg: #fff1f6;
+  --result-border: #ffb8d0;
+  --status-warning: #e8920c;
+  --status-success: #23a657;
+  --status-info: #3e86e5;
+  --status-error: #e8436a;
+  --status-success-bg: #e8faee;
+  --status-success-border: #8ee0a8;
+  --status-error-bg: #ffe8ee;
+  --status-error-border: #ff9eb5;
+  --widget-bg: rgba(255, 250, 248, 0.96);
+  --widget-border: rgba(255, 198, 218, 0.92);
+  --widget-shadow: 0 12px 28px rgba(56, 18, 32, 0.28);
+  --cta-bg: #ff5e96;
+  --cta-fg: #ffffff;
+  --space-sm: 4px;
+  --space-lg: 8px;
+  --space-xl: 12px;
+  --space-2xl: 16px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-full: 999px;
+}

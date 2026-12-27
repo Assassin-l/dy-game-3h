@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.local
+*.tsbuildinfo
+.env
+.env.*
+mochi-pop-card/.dycard/
+mochi-pop-card/.agents/
+mochi-pop-card/.cursor/
+mochi-pop-card/.artifacts/
+mochi-pop-card/.tmp/

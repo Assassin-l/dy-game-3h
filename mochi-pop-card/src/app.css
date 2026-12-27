@@ -1,0 +1,1148 @@
+@import "weapp-tailwindcss";
+@import "@open-dy/vibecoding-sdk-taro/ui/tailwind.css";
+
+@font-face {
+  font-family: "MochiCandy";
+  src: url("https://lf-aihub.douyinvod.com/obj/developer/card_7723660790721104680_ext/634659e44fae.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MochiRound";
+  src: url("https://lf-aihub.douyinvod.com/obj/developer/card_7723660790721104680_ext/9923bb44c2bd.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.mochi-font-rounded {
+  font-family: "MochiRound", "PingFang SC", "Hiragino Maru Gothic ProN", "YouYuan", sans-serif;
+}
+
+.mochi-font-candy {
+  font-family: "MochiCandy", "MochiRound", sans-serif;
+  font-weight: 400;
+}
+
+.mochi-page-bg {
+  background-color: #fff6f9;
+  background-image: linear-gradient(180deg, #ffe6f0 0%, #fff8ee 52%, #ffe6f0 100%);
+}
+
+.mochi-page-fever-bg {
+  background-color: #fff2f8;
+  background-image: linear-gradient(180deg, #ffd8ec 0%, #fff2c6 52%, #eddfff 100%);
+}
+
+/* ==================== UNMISTAKABLE 3D FROSTED CANDY TYPOGRAPHY ==================== */
+.mochi-text-on-candy {
+  font-family: "MochiCandy", "MochiRound", sans-serif;
+  font-weight: 400;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2.5px #c5225f;
+  text-shadow: 0 2px 0 #9c1649, 0 3px 6px rgba(145, 20, 68, 0.35);
+}
+
+.mochi-score-display {
+  font-family: "MochiCandy", "MochiRound", sans-serif;
+  font-weight: 400;
+  color: #ff3a80;
+  font-variant-numeric: tabular-nums;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #ffffff;
+  text-shadow: 0 3px 0 #eb9ab9, 0 5px 10px rgba(214, 48, 114, 0.3);
+}
+
+.mochi-num-candy {
+  font-family: "MochiCandy", "MochiRound", sans-serif;
+  font-weight: 400;
+  color: #6b1d3d;
+  font-variant-numeric: tabular-nums;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3.5px #ffffff;
+  text-shadow: 0 2.5px 0 #efb3ca, 0 4px 8px rgba(176, 52, 98, 0.22);
+}
+
+.mochi-label-candy {
+  font-family: "MochiCandy", "MochiRound", sans-serif;
+  font-weight: 400;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2.5px #ffffff;
+  text-shadow: 0 1.5px 0 rgba(226, 148, 180, 0.85);
+}
+
+.mochi-label-emboss {
+  font-family: "MochiRound", sans-serif;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2.5px #ffffff;
+  text-shadow: 0 1px 0 rgba(235, 168, 194, 0.8);
+}
+
+/* ==================== 3D GLOSSY CANDY PILLS & FROSTED COUNTER ==================== */
+.mochi-pill-grad {
+  background-color: #ff5692;
+  background-image: linear-gradient(180deg, #ff78ae 0%, #ff4a8a 56%, #ff8658 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 0 #d62d6c, 0 7px 16px rgba(232, 54, 120, 0.32);
+}
+
+.mochi-purple-grad {
+  background-color: #8b5cf6;
+  background-image: linear-gradient(135deg, #8b5cf6 0%, #f43f5e 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 0 #6d28d9, 0 6px 14px rgba(139, 92, 246, 0.24);
+}
+
+.mochi-candy-icon-btn {
+  background-color: rgba(255, 248, 251, 0.92);
+  background-image: linear-gradient(180deg, #ffffff 0%, #ffe2ed 100%);
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 2.5px 0 #eaaac2, 0 5px 10px rgba(196, 86, 130, 0.18);
+}
+
+.mochi-hud-counter {
+  background-color: rgba(255, 250, 253, 0.94);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 236, 245, 0.94) 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 0 #eca9c4, 0 8px 18px rgba(194, 82, 126, 0.16);
+}
+
+.mochi-moves-candy {
+  background-color: #ff5c96;
+  background-image: linear-gradient(180deg, #ff80b2 0%, #f03c7d 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 0 #c92663, 0 6px 12px rgba(226, 48, 114, 0.28);
+}
+
+.mochi-moves-low {
+  background-color: #ef4444;
+  background-image: linear-gradient(180deg, #ff6b6b 0%, #dc2626 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 0 #991b1b, 0 6px 14px rgba(220, 38, 38, 0.34);
+}
+
+.mochi-fever-bar-bg {
+  background-color: #ff6ba0;
+  background-image: linear-gradient(90deg, #ff6fa5 0%, #ffbe46 52%, #52d184 100%);
+}
+
+.mochi-fever-active-bar {
+  background-color: #b01858;
+  background-image: linear-gradient(90deg, #a61653 0%, #d42b58 52%, #d45816 100%);
+  border: 2px solid #ffe885;
+  box-shadow: 0 2px 0 #7d0f3e, 0 5px 14px rgba(196, 36, 86, 0.36);
+}
+
+.mochi-fever-active-text {
+  font-family: "MochiRound", "PingFang SC", sans-serif;
+  font-weight: 800;
+  color: #fffef5;
+  text-shadow: 0 1px 1px rgba(72, 6, 30, 0.65);
+}
+
+.mochi-fever-active-pill {
+  background-color: #ffe36e;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(105, 16, 44, 0.32);
+}
+
+.mochi-fever-active-pill-text {
+  font-family: "MochiRound", "PingFang SC", sans-serif;
+  font-weight: 900;
+  color: #7a1c08;
+}
+
+.mochi-fever-gold-fill {
+  background-color: #ffd84d;
+  background-image: linear-gradient(90deg, #fff2a6 0%, #ffd23f 55%, #ff9924 100%);
+}
+
+.mochi-star-fill {
+  background-color: #ff7ba9;
+  background-image: linear-gradient(90deg, #ff6da1 0%, #ffc44d 100%);
+}
+
+.mochi-rainbow-halo {
+  background-color: #fff0f7;
+  background-image: linear-gradient(135deg, #ffd6e8 0%, #fff2b8 50%, #cdeeff 100%);
+}
+
+/* ==================== DEEP-RECESSED 3D STRAWBERRY-CREAM BAKING TRAY ==================== */
+.mochi-board-tray {
+  background-color: #f0b8ce;
+  background-image: linear-gradient(180deg, #fde8f1 0%, #f1bad0 18%, #f8d4e3 100%);
+  border: 3px solid #ffffff;
+  box-shadow:
+    0 6px 0 #dc9ab5,
+    0 18px 34px rgba(176, 62, 108, 0.24),
+    inset 0 2px 5px rgba(255, 255, 255, 0.92);
+}
+
+.mochi-board-tray-fever {
+  background-color: #ffeab3;
+  background-image: linear-gradient(180deg, #fffbe8 0%, #ffe094 22%, #fff3d1 100%);
+  border: 3px solid #ffffff;
+  box-shadow:
+    0 6px 0 #eab308,
+    0 18px 34px rgba(234, 179, 8, 0.28),
+    inset 0 2px 4px rgba(255, 255, 255, 0.95);
+}
+
+/* Authentic concave recessed strawberry-milk pastry molds (NO flat white tiles!) */
+.mochi-slot-recess {
+  background-color: #f4ccdc;
+  background-image: linear-gradient(180deg, #ecc0d3 0%, #fae3ec 38%, #fff6fa 100%);
+  border-top: 2px solid #d994b0;
+  border-left: 1.5px solid #e3a7bf;
+  border-right: 1.5px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 0 3px 6px rgba(176, 62, 108, 0.2);
+}
+
+.mochi-slot-recess-alt {
+  background-color: #f8d8e6;
+  background-image: linear-gradient(180deg, #f2cadb 0%, #fceaf2 40%, #fff9fb 100%);
+  border-top: 2px solid #df9fb9;
+  border-left: 1.5px solid #e8b3c8;
+  border-right: 1.5px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 0 3px 5px rgba(176, 62, 108, 0.16);
+}
+
+.mochi-slot-wafer-1 {
+  background-color: #ffe8b8;
+  background-image: linear-gradient(180deg, #f7ce80 0%, #ffefc9 42%, #fff8e6 100%);
+  border-top: 2px solid #d4983d;
+  border-left: 1.5px solid #e0ad58;
+  border-right: 1.5px solid #fff8e6;
+  border-bottom: 2px solid #fff8e6;
+  box-shadow: inset 0 2.5px 5px rgba(180, 114, 28, 0.22);
+}
+
+.mochi-slot-wafer-2 {
+  background-color: #ffd478;
+  background-image: linear-gradient(180deg, #f4ba54 0%, #ffe4a6 46%, #fff3d1 100%);
+  border-top: 2px solid #c27516;
+  border-left: 1.5px solid #d48622;
+  border-right: 1.5px solid #fff1cf;
+  border-bottom: 2px solid #fff1cf;
+  box-shadow: inset 0 3px 6px rgba(146, 78, 12, 0.26);
+}
+
+.mochi-slot-hint {
+  background-image: radial-gradient(circle, #ffffff 22%, #ffefad 68%, #ffc2da 100%);
+  border: 2px solid #ff4d8f;
+  box-shadow: 0 0 12px rgba(255, 77, 143, 0.48);
+}
+
+.mochi-slot-selected {
+  background-color: #ffe3ee;
+  background-image: radial-gradient(circle, #fff8fb 20%, #ffd4e6 78%, #ffb7d4 100%);
+  border: 2px solid #ff4588;
+  box-shadow: 0 0 10px rgba(255, 69, 136, 0.4), inset 0 2px 4px rgba(255, 255, 255, 0.85);
+}
+
+/* ==================== RICH PASTEL-TINTED 3D CLAY BOOSTER KEYCAPS ==================== */
+.mochi-keycap-pink {
+  background-color: #ffe4ee;
+  background-image: linear-gradient(180deg, #fff4f8 0%, #ffd6e6 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 0 #e69cb8, 0 8px 16px rgba(206, 86, 132, 0.18);
+}
+
+.mochi-keycap-purple {
+  background-color: #efe3ff;
+  background-image: linear-gradient(180deg, #f9f4ff 0%, #e4d2ff 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 0 #be99ee, 0 8px 16px rgba(139, 92, 246, 0.18);
+}
+
+.mochi-keycap-sky {
+  background-color: #dff2ff;
+  background-image: linear-gradient(180deg, #f2faff 0%, #cde9ff 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 0 #8ec4ec, 0 8px 16px rgba(56, 152, 224, 0.18);
+}
+
+.mochi-keycap-honey {
+  background-color: #ffefd0;
+  background-image: linear-gradient(180deg, #fff9ec 0%, #ffe2ad 100%);
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 0 #e5ae58, 0 8px 16px rgba(217, 138, 38, 0.18);
+}
+
+.mochi-keycap-active {
+  background-color: #ffd2e4;
+  background-image: linear-gradient(180deg, #ffebf3 0%, #ffc2da 100%);
+  border: 2px solid #ff4588;
+  box-shadow: 0 4px 0 #d62d6c, 0 8px 18px rgba(232, 54, 120, 0.3);
+}
+
+@keyframes mochiDrop1 {
+  0% {
+    transform: translateY(-108%) scale(0.94, 1.08);
+  }
+  70% {
+    transform: translateY(4%) scale(1.14, 0.85);
+  }
+  86% {
+    transform: translateY(-2%) scale(0.96, 1.05);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes mochiDrop2 {
+  0% {
+    transform: translateY(-216%) scale(0.9, 1.14);
+  }
+  72% {
+    transform: translateY(5%) scale(1.16, 0.82);
+  }
+  88% {
+    transform: translateY(-3%) scale(0.95, 1.06);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes mochiDrop3 {
+  0% {
+    transform: translateY(-324%) scale(0.88, 1.18);
+  }
+  74% {
+    transform: translateY(6%) scale(1.18, 0.8);
+  }
+  89% {
+    transform: translateY(-3%) scale(0.94, 1.07);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes mochiDrop4 {
+  0% {
+    transform: translateY(-432%) scale(0.86, 1.2);
+  }
+  75% {
+    transform: translateY(6%) scale(1.18, 0.79);
+  }
+  90% {
+    transform: translateY(-3%) scale(0.94, 1.07);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes mochiDrop5 {
+  0% {
+    transform: translateY(-540%) scale(0.85, 1.22);
+  }
+  76% {
+    transform: translateY(7%) scale(1.2, 0.78);
+  }
+  90% {
+    transform: translateY(-3%) scale(0.94, 1.08);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes mochiDrop6 {
+  0% {
+    transform: translateY(-648%) scale(0.84, 1.22);
+  }
+  77% {
+    transform: translateY(7%) scale(1.2, 0.78);
+  }
+  91% {
+    transform: translateY(-3%) scale(0.94, 1.08);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@keyframes mochiShatterCore {
+  0% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  28% {
+    opacity: 1;
+    transform: scale(1.28, 0.78) rotate(-6deg);
+  }
+  58% {
+    opacity: 0.75;
+    transform: scale(1.38, 1.32) rotate(10deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.18) rotate(26deg);
+  }
+}
+
+@keyframes mochiShatterRing {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.32);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.58);
+  }
+}
+
+@keyframes mochiShard1 {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1.1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-24px, -24px) scale(0.35) rotate(-75deg);
+  }
+}
+
+@keyframes mochiShard2 {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1.1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(25px, -21px) scale(0.35) rotate(80deg);
+  }
+}
+
+@keyframes mochiShard3 {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1.05) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-26px, 16px) scale(0.3) rotate(-95deg);
+  }
+}
+
+@keyframes mochiShard4 {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1.05) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(24px, 19px) scale(0.3) rotate(90deg);
+  }
+}
+
+@keyframes mochiShard5 {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-4px, -29px) scale(0.28) rotate(50deg);
+  }
+}
+
+@keyframes mochiShard6 {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(5px, 26px) scale(0.28) rotate(-55deg);
+  }
+}
+
+@keyframes mochiSelectHop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1.06, 0.96);
+  }
+  50% {
+    transform: translateY(-6%) scale(0.98, 1.1);
+  }
+}
+
+@keyframes mochiHintWiggle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  30% {
+    transform: scale(1.08) rotate(-5deg);
+  }
+  70% {
+    transform: scale(1.08) rotate(5deg);
+  }
+}
+
+@keyframes mochiRainbowGlow {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes mochiMascotFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(2deg);
+  }
+}
+
+@keyframes mochiMascotJump {
+  0%,
+  100% {
+    transform: translateY(0) scale(1.04, 0.96);
+  }
+  50% {
+    transform: translateY(-8px) scale(0.95, 1.08);
+  }
+}
+
+@keyframes mochiBoardShake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-4px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+  80% {
+    transform: translateX(-2px);
+  }
+}
+
+@keyframes mochiBoardShakeMd {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  20% {
+    transform: translate(-6px, -3px) scale(1.015);
+  }
+  45% {
+    transform: translate(6px, 4px) scale(0.99);
+  }
+  70% {
+    transform: translate(-4px, 2px) scale(1.008);
+  }
+}
+
+@keyframes mochiBoardShakeLg {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  16% {
+    transform: translate(-9px, -5px) scale(1.028) rotate(-1deg);
+  }
+  34% {
+    transform: translate(9px, 6px) scale(0.985) rotate(1deg);
+  }
+  54% {
+    transform: translate(-7px, 4px) scale(1.018) rotate(-0.7deg);
+  }
+  76% {
+    transform: translate(5px, -3px) scale(0.995) rotate(0.4deg);
+  }
+}
+
+@keyframes mochiBoardShakeMega {
+  0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  12% {
+    transform: translate(-11px, -7px) scale(1.045) rotate(-1.6deg);
+  }
+  26% {
+    transform: translate(12px, 8px) scale(0.968) rotate(1.6deg);
+  }
+  42% {
+    transform: translate(-10px, 6px) scale(1.032) rotate(-1.2deg);
+  }
+  58% {
+    transform: translate(9px, -6px) scale(0.982) rotate(1deg);
+  }
+  74% {
+    transform: translate(-6px, 3px) scale(1.014) rotate(-0.5deg);
+  }
+  88% {
+    transform: translate(3px, -2px) scale(1.004) rotate(0.2deg);
+  }
+  100% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes mochiShatterCoreMega {
+  0% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  24% {
+    opacity: 1;
+    transform: scale(1.48, 0.72) rotate(-10deg);
+  }
+  54% {
+    opacity: 0.92;
+    transform: scale(1.66, 1.56) rotate(14deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.1) rotate(36deg);
+  }
+}
+
+@keyframes mochiShatterRingMega {
+  0% {
+    opacity: 1;
+    transform: scale(0.25);
+  }
+  55% {
+    opacity: 0.85;
+    transform: scale(1.48);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.15);
+  }
+}
+
+@keyframes mochiMegaFlash {
+  0% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+  22% {
+    opacity: 0.95;
+    transform: scale(1.02);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes mochiMegaWave {
+  0% {
+    opacity: 0.96;
+    transform: translate(-50%, -50%) scale(0.18);
+  }
+  60% {
+    opacity: 0.72;
+    transform: translate(-50%, -50%) scale(1.38);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.15);
+  }
+}
+
+@keyframes mochiLuckyPulse {
+  0%,
+  100% {
+    transform: scale(1) rotate(-3deg);
+  }
+  50% {
+    transform: scale(1.14) rotate(3deg);
+  }
+}
+
+@keyframes mochiCalloutBig {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px) scale(0.58);
+  }
+  24% {
+    opacity: 1;
+    transform: translate(-50%, -2px) scale(1.18);
+  }
+  42% {
+    opacity: 1;
+    transform: translate(-50%, -4px) scale(1.04);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -9px) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -18px) scale(0.92);
+  }
+}
+
+@keyframes mochiCalloutMega {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 14px) scale(0.42) rotate(-4deg);
+  }
+  22% {
+    opacity: 1;
+    transform: translate(-50%, -4px) scale(1.32) rotate(2deg);
+  }
+  40% {
+    opacity: 1;
+    transform: translate(-50%, -6px) scale(1.1) rotate(-1deg);
+  }
+  78% {
+    opacity: 1;
+    transform: translate(-50%, -12px) scale(1.14) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -22px) scale(0.95);
+  }
+}
+
+@keyframes mcf1 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.25) rotate(0deg); }
+  100% { opacity: 0; transform: translate(-112px, -96px) scale(0.45) rotate(-180deg); }
+}
+@keyframes mcf2 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.25) rotate(0deg); }
+  100% { opacity: 0; transform: translate(116px, -90px) scale(0.45) rotate(195deg); }
+}
+@keyframes mcf3 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.2) rotate(0deg); }
+  100% { opacity: 0; transform: translate(-122px, 84px) scale(0.4) rotate(-210deg); }
+}
+@keyframes mcf4 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.2) rotate(0deg); }
+  100% { opacity: 0; transform: translate(118px, 88px) scale(0.4) rotate(205deg); }
+}
+@keyframes mcf5 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.3) rotate(0deg); }
+  100% { opacity: 0; transform: translate(-18px, -132px) scale(0.42) rotate(140deg); }
+}
+@keyframes mcf6 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.3) rotate(0deg); }
+  100% { opacity: 0; transform: translate(22px, 128px) scale(0.42) rotate(-150deg); }
+}
+@keyframes mcf7 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.15) rotate(0deg); }
+  100% { opacity: 0; transform: translate(-138px, -10px) scale(0.38) rotate(-165deg); }
+}
+@keyframes mcf8 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.15) rotate(0deg); }
+  100% { opacity: 0; transform: translate(138px, 14px) scale(0.38) rotate(175deg); }
+}
+@keyframes mcf9 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.2) rotate(0deg); }
+  100% { opacity: 0; transform: translate(-72px, -124px) scale(0.4) rotate(-130deg); }
+}
+@keyframes mcf10 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.2) rotate(0deg); }
+  100% { opacity: 0; transform: translate(78px, -120px) scale(0.4) rotate(145deg); }
+}
+@keyframes mcf11 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.2) rotate(0deg); }
+  100% { opacity: 0; transform: translate(-76px, 120px) scale(0.4) rotate(-155deg); }
+}
+@keyframes mcf12 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1.2) rotate(0deg); }
+  100% { opacity: 0; transform: translate(82px, 118px) scale(0.4) rotate(160deg); }
+}
+
+@keyframes mochiCalloutPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 8px) scale(0.7);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1.08);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -6px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -14px) scale(0.92);
+  }
+}
+
+.mochi-drop-1 {
+  animation: mochiDrop1 0.3s cubic-bezier(0.24, 0.84, 0.36, 1);
+}
+
+.mochi-drop-2 {
+  animation: mochiDrop2 0.34s cubic-bezier(0.26, 0.84, 0.36, 1);
+}
+
+.mochi-drop-3 {
+  animation: mochiDrop3 0.37s cubic-bezier(0.28, 0.82, 0.36, 1);
+}
+
+.mochi-drop-4 {
+  animation: mochiDrop4 0.4s cubic-bezier(0.3, 0.82, 0.36, 1);
+}
+
+.mochi-drop-5 {
+  animation: mochiDrop5 0.43s cubic-bezier(0.32, 0.8, 0.36, 1);
+}
+
+.mochi-drop-6 {
+  animation: mochiDrop6 0.46s cubic-bezier(0.32, 0.8, 0.36, 1);
+}
+
+.mochi-anim-shatter {
+  animation: mochiShatterCore 0.28s ease-out forwards;
+}
+
+.mochi-shatter-ring {
+  position: absolute;
+  inset: 2px;
+  border-radius: 999px;
+  border: 3px solid #ff8ab6;
+  pointer-events: none;
+  z-index: 15;
+  animation: mochiShatterRing 0.28s ease-out forwards;
+}
+
+.mochi-shard {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -5px;
+  margin-left: -5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 4px 7px 3px 6px;
+  border: 1.5px solid #ffffff;
+  pointer-events: none;
+  z-index: 16;
+}
+
+.mochi-shard-sm {
+  margin-top: -4px;
+  margin-left: -4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+}
+
+.mochi-shard-1 {
+  animation: mochiShard1 0.28s cubic-bezier(0.18, 0.82, 0.32, 1) forwards;
+}
+
+.mochi-shard-2 {
+  animation: mochiShard2 0.28s cubic-bezier(0.18, 0.82, 0.32, 1) forwards;
+}
+
+.mochi-shard-3 {
+  animation: mochiShard3 0.28s cubic-bezier(0.18, 0.82, 0.32, 1) forwards;
+}
+
+.mochi-shard-4 {
+  animation: mochiShard4 0.28s cubic-bezier(0.18, 0.82, 0.32, 1) forwards;
+}
+
+.mochi-shard-5 {
+  animation: mochiShard5 0.28s cubic-bezier(0.18, 0.82, 0.32, 1) forwards;
+}
+
+.mochi-shard-6 {
+  animation: mochiShard6 0.28s cubic-bezier(0.18, 0.82, 0.32, 1) forwards;
+}
+
+.mochi-anim-selected {
+  animation: mochiSelectHop 0.65s ease-in-out infinite;
+}
+
+.mochi-anim-hint {
+  animation: mochiHintWiggle 0.9s ease-in-out infinite;
+}
+
+.mochi-anim-rainbow {
+  animation: mochiRainbowGlow 1.3s ease-in-out infinite;
+}
+
+.mochi-mascot-float {
+  animation: mochiMascotFloat 3s ease-in-out infinite;
+}
+
+.mochi-mascot-jump {
+  animation: mochiMascotJump 0.55s ease-in-out infinite;
+}
+
+/* Board tray stays stationary on mobile GPU compositors to prevent tile drop-out / flicker */
+.mochi-board-shake {
+  animation: none;
+}
+
+.mochi-shake-1,
+.mochi-shake-2,
+.mochi-shake-3,
+.mochi-shake-4 {
+  animation: none;
+}
+
+.mochi-anim-shatter-mega {
+  animation: mochiShatterCoreMega 0.42s cubic-bezier(0.18, 0.85, 0.3, 1) forwards;
+}
+
+.mochi-shatter-ring-mega {
+  position: absolute;
+  inset: -4px;
+  border-radius: 999px;
+  border: 4px solid #ffd54a;
+  pointer-events: none;
+  z-index: 16;
+  animation: mochiShatterRingMega 0.42s ease-out forwards;
+}
+
+.mochi-shatter-ring-inner {
+  position: absolute;
+  inset: 4px;
+  border-radius: 999px;
+  border: 2.5px solid #ffffff;
+  pointer-events: none;
+  z-index: 17;
+  animation: mochiShatterRing 0.34s ease-out forwards;
+}
+
+.mochi-shard-big {
+  margin-top: -7px;
+  margin-left: -7px;
+  width: 14px;
+  height: 14px;
+  border-width: 2px;
+}
+
+.mochi-slot-lucky {
+  background-image: radial-gradient(circle, rgba(255, 250, 205, 0.92) 15%, rgba(255, 214, 74, 0.36) 72%, transparent 100%);
+  border-radius: 999px;
+}
+
+.mochi-lucky-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  z-index: 12;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  height: 16px;
+  border-radius: 999px;
+  border: 1.5px solid #ffffff;
+  background-color: #ffbe26;
+  background-image: linear-gradient(180deg, #fff5a8 0%, #ffbe26 56%, #e6820a 100%);
+  box-shadow: 0 2px 4px rgba(176, 92, 0, 0.36);
+  animation: mochiLuckyPulse 1.4s ease-in-out infinite;
+}
+
+.mochi-lucky-badge-txt {
+  font-family: "MochiCandy", "MochiRound", sans-serif;
+  color: #6b2400;
+}
+
+.mochi-mega-flash-2 {
+  background-image: radial-gradient(circle, rgba(255, 240, 175, 0.55) 0%, rgba(255, 118, 168, 0.22) 55%, rgba(255, 255, 255, 0) 78%);
+  animation: mochiMegaFlash 0.36s ease-out forwards;
+}
+
+.mochi-mega-flash-3 {
+  background-image: radial-gradient(circle, rgba(255, 252, 214, 0.82) 0%, rgba(255, 166, 74, 0.42) 48%, rgba(255, 86, 152, 0.14) 76%, rgba(255, 255, 255, 0) 94%);
+  animation: mochiMegaFlash 0.44s ease-out forwards;
+}
+
+.mochi-mega-flash-4 {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.94) 0%, rgba(255, 216, 78, 0.65) 36%, rgba(255, 84, 154, 0.45) 64%, rgba(145, 92, 255, 0.24) 84%, rgba(255, 255, 255, 0) 100%);
+  animation: mochiMegaFlash 0.52s ease-out forwards;
+}
+
+.mochi-mega-wave {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150px;
+  height: 150px;
+  border-radius: 999px;
+  border: 6px solid #fff3a1;
+  box-shadow: 0 0 18px rgba(255, 94, 156, 0.65);
+  animation: mochiMegaWave 0.46s cubic-bezier(0.16, 0.82, 0.3, 1) forwards;
+}
+
+.mochi-mega-wave-2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  border: 5px solid #ff6aa8;
+  animation: mochiMegaWave 0.54s 0.06s cubic-bezier(0.16, 0.82, 0.3, 1) forwards;
+}
+
+.mochi-confetti {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 13px;
+  height: 13px;
+  margin-top: -6px;
+  margin-left: -6px;
+  border-radius: 4px 8px 3px 7px;
+  border: 2px solid #ffffff;
+}
+
+.mochi-confetti-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.mcf-1 { background-color: #ff4d8d; animation: mcf1 0.5s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-2 { background-color: #ffcf33; animation: mcf2 0.5s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-3 { background-color: #56ccf2; animation: mcf3 0.52s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-4 { background-color: #6ee79a; animation: mcf4 0.52s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-5 { background-color: #c084fc; animation: mcf5 0.48s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-6 { background-color: #ff944d; animation: mcf6 0.48s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-7 { background-color: #ff7ab8; animation: mcf7 0.52s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-8 { background-color: #ffe066; animation: mcf8 0.52s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-9 { background-color: #60a5fa; animation: mcf9 0.54s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-10 { background-color: #f472b6; animation: mcf10 0.54s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-11 { background-color: #4ade80; animation: mcf11 0.54s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+.mcf-12 { background-color: #fbbf24; animation: mcf12 0.54s cubic-bezier(0.16, 0.85, 0.3, 1) forwards; }
+
+.mochi-callout-pop {
+  animation: mochiCalloutPop 0.9s ease-out forwards;
+}
+
+.mochi-callout-big {
+  animation: mochiCalloutBig 1.05s cubic-bezier(0.18, 0.85, 0.3, 1) forwards;
+}
+
+.mochi-callout-mega {
+  animation: mochiCalloutMega 1.2s cubic-bezier(0.18, 0.88, 0.28, 1) forwards;
+}
+
+.mochi-callout-mega-grad {
+  background-color: #ff4588;
+  background-image: linear-gradient(135deg, #ffba24 0%, #ff4588 52%, #8b5cf6 100%);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 4px 0 #b31f5c, 0 10px 24px rgba(232, 42, 118, 0.48);
+}
+
+/* ==================== SMOOTH TWO-TILE PHYSICAL DRAG & SWAP ANIMATIONS ==================== */
+@keyframes mochiSwapRight {
+  0% { transform: translate(0, 0) scale(1.06); }
+  48% { transform: translate(60%, -6%) scale(1.13); }
+  100% { transform: translate(114%, 0) scale(1); }
+}
+
+@keyframes mochiSwapLeft {
+  0% { transform: translate(0, 0) scale(1); }
+  48% { transform: translate(-60%, 4%) scale(0.94); }
+  100% { transform: translate(-114%, 0) scale(1); }
+}
+
+@keyframes mochiSwapDown {
+  0% { transform: translate(0, 0) scale(1.06); }
+  48% { transform: translate(4%, 60%) scale(1.13); }
+  100% { transform: translate(0, 114%) scale(1); }
+}
+
+@keyframes mochiSwapUp {
+  0% { transform: translate(0, 0) scale(1); }
+  48% { transform: translate(-4%, -60%) scale(0.94); }
+  100% { transform: translate(0, -114%) scale(1); }
+}
+
+@keyframes mochiFailRight {
+  0% { transform: translate(0, 0) scale(1.06); }
+  40% { transform: translate(62%, 0) scale(0.92, 1.08); }
+  74% { transform: translate(-8%, 0) scale(1.04, 0.96); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes mochiFailLeft {
+  0% { transform: translate(0, 0) scale(1.06); }
+  40% { transform: translate(-62%, 0) scale(0.92, 1.08); }
+  74% { transform: translate(8%, 0) scale(1.04, 0.96); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes mochiFailDown {
+  0% { transform: translate(0, 0) scale(1.06); }
+  40% { transform: translate(0, 62%) scale(1.08, 0.92); }
+  74% { transform: translate(0, -8%) scale(0.96, 1.04); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes mochiFailUp {
+  0% { transform: translate(0, 0) scale(1.06); }
+  40% { transform: translate(0, -62%) scale(1.08, 0.92); }
+  74% { transform: translate(0, 8%) scale(0.96, 1.04); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+.mochi-swap-right {
+  z-index: 25;
+  animation: mochiSwapRight 0.185s cubic-bezier(0.22, 0.86, 0.34, 1) forwards;
+}
+
+.mochi-swap-left {
+  z-index: 18;
+  animation: mochiSwapLeft 0.185s cubic-bezier(0.22, 0.86, 0.34, 1) forwards;
+}
+
+.mochi-swap-down {
+  z-index: 25;
+  animation: mochiSwapDown 0.185s cubic-bezier(0.22, 0.86, 0.34, 1) forwards;
+}
+
+.mochi-swap-up {
+  z-index: 18;
+  animation: mochiSwapUp 0.185s cubic-bezier(0.22, 0.86, 0.34, 1) forwards;
+}
+
+.mochi-fail-right {
+  z-index: 25;
+  animation: mochiFailRight 0.31s cubic-bezier(0.28, 0.8, 0.32, 1);
+}
+
+.mochi-fail-left {
+  z-index: 25;
+  animation: mochiFailLeft 0.31s cubic-bezier(0.28, 0.8, 0.32, 1);
+}
+
+.mochi-fail-down {
+  z-index: 25;
+  animation: mochiFailDown 0.31s cubic-bezier(0.28, 0.8, 0.32, 1);
+}
+
+.mochi-fail-up {
+  z-index: 25;
+  animation: mochiFailUp 0.31s cubic-bezier(0.28, 0.8, 0.32, 1);
+}
+
+.mochi-dragging {
+  z-index: 28;
+  transition: none;
+}
